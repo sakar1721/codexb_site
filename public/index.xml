@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>CODEX-b | </title>
+    <link>http://localhost:1313/</link>
+      <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <description>CODEX-b</description>
+    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 05 Jan 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>http://localhost:1313/media/icon_hu_b168ea28ce02f000.png</url>
+      <title>CODEX-b</title>
+      <link>http://localhost:1313/</link>
+    </image>
+    
+    <item>
+      <title>CODEX-beta records first data</title>
+      <link>http://localhost:1313/news/codex-%CE%B2-records-first-data/</link>
+      <pubDate>Wed, 08 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/news/codex-%CE%B2-records-first-data/</guid>
+      <description>&lt;figure style=&#34;margin: 2rem 0;&#34;&gt;
+  &lt;img src=&#34;featured.png&#34;
+       alt=&#34;Standard Model&#34;
+       style=&#34;margin: 0 auto;&#34;&gt;
+  &lt;figcaption style=&#34;font-size:0.8rem; color:#888; text-align:center; margin-top:4px;&#34;&gt;
+    Credit: Carlos Vázquez Sierra, University of A Coruña. Source: Lawrence Berkeley National Laboratory. 
+  &lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;The first data from the CODEX-β demonstrator were successfully recorded at CERN, marking a significant milestone in the development of the proposed full-scale CODEX-b experiment.&lt;/p&gt;
+&lt;p&gt;
+&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>CODEX-b(β): Status and Prospects</title>
+      <link>http://localhost:1313/news/status-and-prospects/</link>
+      <pubDate>Tue, 19 May 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/news/status-and-prospects/</guid>
+      <description>&lt;figure style=&#34;margin: 2rem 0;&#34;&gt;
+  &lt;img src=&#34;featured.png&#34;
+       alt=&#34;Standard Model&#34;
+       style=&#34;margin: 0 auto;&#34;&gt;
+  &lt;figcaption style=&#34;font-size:0.8rem; color:#888; text-align:center; margin-top:4px;&#34;&gt;
+    Photo: IGFAE team members alongside the CODEX-β demonstrator at CERN. Source: [Instituto Galego de Física de Altas Enerxías (IGFAE)](https://igfae.usc.es/igfae/en/category/news/scientific-news/). 
+  &lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;Recent developments in the CODEX-b experiment were presented, with progress in detector construction, CODEX-β commissioning, and future experimental prospects highlighted.&lt;/p&gt;
+&lt;p&gt;
+&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>The Road Ahead for CODEX-b</title>
+      <link>http://localhost:1313/news/the-road-ahead/</link>
+      <pubDate>Mon, 14 Mar 2022 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/news/the-road-ahead/</guid>
+      <description>&lt;figure style=&#34;margin: 2rem 0;&#34;&gt;
+  &lt;img src=&#34;featured.png&#34;
+       alt=&#34;Standard Model&#34;
+       style=&#34;margin: 0 auto;&#34;&gt;
+  &lt;figcaption style=&#34;font-size:0.8rem; color:#888; text-align:center; margin-top:4px;&#34;&gt;
+    Photo: LHCb experiment at CERN. Credit: Maximilien Brice and Julien Marius Ordan / CERN. Source: CERN Document Server.
+  &lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;The scientific motivation, detector design, and future development plans for CODEX-b were outlined, with particular emphasis placed on the CODEX-β demonstrator and its role in searching for long-lived particles.&lt;/p&gt;
+&lt;p&gt;
+&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>The Standard Model</title>
+      <link>http://localhost:1313/about/the-standard-model/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/about/the-standard-model/</guid>
+      <description>&lt;h1 id=&#34;the-standard-model&#34;&gt;The Standard Model&lt;/h1&gt;
+&lt;p&gt;Developed in the early 1970s, the Standard Model is the culmination of all the theories and discoveries made by physicists since the 1930s about the fundamental building blocks of the universe. It describes the fundamental particles, and three of the four fundamental forces that govern them. It has been able to accurately describe most experimental results and predict a wide range of physical phenomena. It remains our best understanding of the fundamental particles and their interactions.&lt;/p&gt;
+&lt;h3 id=&#34;fundamental-particles&#34;&gt;Fundamental Particles&lt;/h3&gt;
+&lt;p&gt;All matter in the universe is comprised of elementary particles that occur in two types, quarks and leptons. There are 6 quarks and 6 leptons which are related in pairs or “generations” with the lightest and most stable being the first generation and the heaviest and least stable being the third generation.&lt;/p&gt;
+&lt;figure style=&#34;margin: 2rem 0;&#34;&gt;
+  &lt;img src=&#34;standard-model.png&#34;
+       alt=&#34;Standard Model&#34;
+       style=&#34;margin: 0 auto;&#34;&gt;
+  &lt;figcaption style=&#34;font-size:0.8rem; color:#888; text-align:center; margin-top:4px;&#34;&gt;
+    Particules du Modèle standard (Image: Daniel Dominguez/CERN). Source: CERN (CDS) 
+  &lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h3 id=&#34;quarks-and-leptons&#34;&gt;Quarks and Leptons&lt;/h3&gt;
+&lt;table&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;Generation&lt;/th&gt;
+					&lt;th&gt;Quarks&lt;/th&gt;
+					&lt;th&gt;Leptons&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;&lt;strong&gt;1st&lt;/strong&gt;&lt;/td&gt;
+					&lt;td&gt;Up (u), Down (d)&lt;/td&gt;
+					&lt;td&gt;Electron (e⁻), Electron neutrino (νₑ)&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;&lt;strong&gt;2nd&lt;/strong&gt;&lt;/td&gt;
+					&lt;td&gt;Charm (c), Strange (s)&lt;/td&gt;
+					&lt;td&gt;Muon (μ⁻), Muon neutrino (νμ)&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;&lt;strong&gt;3rd&lt;/strong&gt;&lt;/td&gt;
+					&lt;td&gt;Top (t), Bottom (b)&lt;/td&gt;
+					&lt;td&gt;Tau (τ⁻), Tau neutrino (ντ)&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;All stable matter in the universe is made up of first-generation quarks and leptons. Any heavier particle decays into the next most stable level quickly. Quarks are also categorized as “colors” and mix to form colorless objects.&lt;/p&gt;
+&lt;p&gt;The electron, muon and tau have electric charges and significant mass, whereas the neutrinos are electrically neutral and have very little mass.&lt;/p&gt;
+&lt;h3 id=&#34;the-four-fundamental-forces&#34;&gt;The Four Fundamental Forces&lt;/h3&gt;
+&lt;p&gt;There are four fundamental forces in the universe; strong force, electromagnetic force, weak force, gravitational force, strongest to weakest respectively. The gravitational force and electromagnetic force have infinite ranges, and the strong and weak force are only effective over a short distance and very dominant at a subatomic scale.&lt;/p&gt;
+&lt;h3 id=&#34;force-carrier-particles&#34;&gt;Force-Carrier Particles&lt;/h3&gt;
+&lt;p&gt;Particles of matter transfer discrete amounts of energy by exchanging force-carrier particles called “bosons” resulting in the fundamental forces. Each force corresponds to its own bosons.&lt;/p&gt;
+&lt;p&gt;Strong force – carried by “gluons”&lt;/p&gt;
+&lt;p&gt;Electromagnetic force – carried by “photons”&lt;/p&gt;
+&lt;p&gt;Weak force – carried by “W and Z bosons”&lt;/p&gt;
+&lt;p&gt;&lt;i&gt;&lt;strong&gt;Gravitons are supposed to be the force-carrier particle for gravity. However, incorporating gravitons in the Standard Model has proven to be difficult.&lt;/strong&gt;&lt;/i&gt;&lt;/p&gt;
+&lt;h3 id=&#34;the-higgs-boson&#34;&gt;The Higgs Boson&lt;/h3&gt;
+&lt;p&gt;The Higgs boson particle was observed at the ATLAS and CMS experiments at CERN’s Large Hadron Collider (LHC) in July 2012 after it was predicted by the Standard Model which “contributes to our understanding of origin of mass of subatomic particles” as stated in the subsequent awarding of the 2013 Nobel prize for Physics to François Englert and Peter Higgs.&lt;/p&gt;
+&lt;p&gt;The quantum theory describes the micro world, whereas the general theory of relativity describes the macro world. These theories have not been able to be made mathematically compatible in the context of the Standard Model. Despite that, the relatively negligible effect of gravity at subatomic scale allows for the Standard Model to work.&lt;/p&gt;
+&lt;p&gt;The Standard Model is the best description of the subatomic world to date, yet it is still incomplete. The theory omits gravity. The theory has not given answers to important questions like “what is dark matter?”, “what happened to the antimatter after the big bang?” Although the Standard Model accurately describes the phenomena in its domain, there is much more to be discovered about the universe.&lt;/p&gt;
+&lt;h2 id=&#34;searching-for-particles&#34;&gt;Searching for Particles&lt;/h2&gt;
+&lt;h3 id=&#34;why-particle-accelerators-are-used&#34;&gt;Why Particle Accelerators Are Used&lt;/h3&gt;
+&lt;p&gt;Particle accelerators push particles to very high momentum. And since particles have wave-like properties, their wavelengths decrease as their momentum increases, enabling physicists to probe and study the particles more easily. Particle accelerators also provide particles with extremely high energy, enough to create particles that are not available in normal conditions.&lt;/p&gt;
+&lt;h3 id=&#34;linear-and-circular-accelerators&#34;&gt;Linear and Circular Accelerators&lt;/h3&gt;
+&lt;p&gt;Particle accelerators accelerate charged particles by repeated attraction and repulsion using electric fields. They can be linear or circular. In linear accelerators, travelling electromagnetic waves provide repeated boosts to accelerate particles. In a circular accelerator, the particles receive repeated boosts on each pass as they travel around the same ring as powerful magnets bend the particles’ trajectory to keep them in the ring. This enables the particles to gain an enormous amount of energy without the need for a large linear path.&lt;/p&gt;
+&lt;figure style=&#34;margin: 2rem 0;&#34;&gt;
+  &lt;img src=&#34;accelerators.png&#34;
+       alt=&#34;Circular and Linear Accelerators&#34;
+       style=&#34;margin: 0 auto;&#34;&gt;
+  &lt;figcaption style=&#34;font-size:0.8rem; color:#888; text-align:center; margin-top:4px;&#34;&gt;
+     Source: Maurizio Vretenar, CERN, &lt;i&gt;Introduction to RF Linear Accelerators&lt;/i&gt; (2010)
+  &lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h3 id=&#34;particle-collisions-and-events&#34;&gt;Particle Collisions and Events&lt;/h3&gt;
+&lt;p&gt;The LHC is a circular colliding-beam accelerator. In a colliding-beam experiment, two very high energy particle beams travel towards each other and collide at a designated collision point. Due to the high energy of both beams, more of the energy is available to produce heavy particles as compared to a fixed-target collision experiment.&lt;/p&gt;
+&lt;p&gt;New particles are produced in these high-energy collisions due to the mass-energy equivalence relation. Each collision is called an “event” which may produce very unstable particles that decay into more stable products that are also studied. The resultant particles are recorded to study their properties and compared to the existing theory to account for any unusual behavior.&lt;/p&gt;
+&lt;h3 id=&#34;detecting-particles&#34;&gt;Detecting Particles&lt;/h3&gt;
+&lt;p&gt;Many particles produced by the collisions cannot be observed as they decay very quickly. The detectors at a particle accelerator can measure a particle which interacts with the detector material directly in a significant way or record the decay products and reconstruct what could have happened before.  Modern particle detectors contain several layers, each collecting different information about the particle.&lt;/p&gt;
+&lt;h3 id=&#34;detector-components&#34;&gt;Detector Components&lt;/h3&gt;
+&lt;table&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;Component&lt;/th&gt;
+					&lt;th&gt;What it does&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;&lt;strong&gt;Tracking detector&lt;/strong&gt;&lt;/td&gt;
+					&lt;td&gt;Records the paths of charged particles&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;&lt;strong&gt;Electromagnetic calorimeter&lt;/strong&gt;&lt;/td&gt;
+					&lt;td&gt;Measures the energy of electrons, positrons and photons&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;&lt;strong&gt;Hadron calorimeter&lt;/strong&gt;&lt;/td&gt;
+					&lt;td&gt;Measures the energy of hadrons&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
+&lt;/table&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>What does CODEX-b do?</title>
+      <link>http://localhost:1313/about/what-does-codex-b-do/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/about/what-does-codex-b-do/</guid>
+      <description>&lt;h3 id=&#34;overview&#34;&gt;Overview&lt;/h3&gt;
+&lt;p&gt;COmpact Detector for EXotics at LHCb (CODEX-b) is a proposed particle detector designed to detect displaced long-lived particles (LLP) produced in collisions at the Lagre Hadron Collider (LHC). Unlike other detectors at the LHC, it would in a shielded lateral position to the collision point to the LHCb, in a low-background envrionment making the detection of the unusual decays of LLPs compared to other particles.&lt;/p&gt;
+&lt;h3 id=&#34;location&#34;&gt;Location&lt;/h3&gt;
+&lt;p&gt;CODEX-b is planned to take advantage of the existing shielding and infrastructure at LHCb sitting near Interaction Point 8 (IP8), away from the direct path of the particle beam. The baseline volume extends from 26 to 26 m. The final position and geometry is still being optimized to accomodate the existing equipment and engineering limitations.&lt;/p&gt;
+&lt;h3 id=&#34;dimensions&#34;&gt;Dimensions&lt;/h3&gt;
+&lt;p&gt;The CODEX-b detector would occupy a volume of 10m X 10m X 10m with approximately 800 Resisitve Panel Chamber (RPC) triplet panels. More optimized designs include less panels while retaining its ability to detect LLPs.&lt;/p&gt;
+&lt;h3 id=&#34;design&#34;&gt;Design&lt;/h3&gt;
+&lt;p&gt;CODEX-b uses Resistive Panel Chamber (RPC) as its primary tracking technology. It&amp;rsquo;s design is derived from the muon-system upgrade for the ATLAS experiment at the LHC. Mutiple layers of detectors improve spatial and temporal precision by taking several measurement points.&lt;/p&gt;
+&lt;p&gt;In order to create an environment where a displaced muti-particle decay is not prevalent due to ordinary particles entering the detector volume from IP8, the region is equipped with a 3m radiation wall, lead shielding and an active veto system (concurrent detection and supression of ordinary particles before its creates a signal).&lt;/p&gt;
+&lt;p&gt;CODEX-b is also designed to work together with LHCb enabling a candidate decay detected in CODEX-b to be compared with the information from the same proton-proton collision at LHCb to further study how the LLP may have been produced.&lt;/p&gt;
+&lt;figure style=&#34;margin: 2rem 0;&#34;&gt;
+  &lt;img src=&#34;detector.png&#34;
+       alt=&#34;Detector&#34;
+       style=&#34;margin: 0 auto;&#34;&gt;
+  &lt;figcaption style=&#34;font-size:0.8rem; color:#888; text-align:center; margin-top:4px;&#34;&gt;
+    CODEX-b baseline detector design. Source: Michael K. Wilkinson on behalf of the CODEX-b Collaboration, &lt;i&gt;CODEX-b(β): Status and Prospects&lt;/i&gt;, SUSY 2026 
+  &lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;figure style=&#34;margin: 2rem 0;&#34;&gt;
+  &lt;img src=&#34;shielding.png&#34;
+       alt=&#34;Shielding&#34;
+       style=&#34;margin: 0 auto;&#34;&gt;
+  &lt;figcaption style=&#34;font-size:0.8rem; color:#888; text-align:center; margin-top:4px;&#34;&gt;
+    CODEX-b shielding and background-veto concept. Source: Michael K. Wilkinson on behalf of the CODEX-b Collaboration, &lt;i&gt;CODEX-b(β): Status and Prospects&lt;/i&gt;, SUSY 2026. 
+  &lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h3 id=&#34;how-does-the-dectector-work&#34;&gt;How does the dectector work?&lt;/h3&gt;
+&lt;p&gt;If a long-lived particle is produced in a collision at LHCb travels away from the point of interaction and then decays inside the detector volume in CODEX-b, it may produce two or more charged Standard Model particles which each create detection signals as they pass the RPC panels. The trajectories of these charged particles can be reconstructed and traced back to one point (called &amp;lsquo;displaced decay vertex&amp;rsquo;), which is what CODEX-b is designed to search for. It specifically studies two or more charged particle tracks inside the detector volume.&lt;/p&gt;
+&lt;figure style=&#34;margin: 2rem 0;&#34;&gt;
+  &lt;img src=&#34;lhcb.png&#34;
+       alt=&#34;LHCb trigger&#34;
+       style=&#34;margin: 0 auto;&#34;&gt;
+  &lt;figcaption style=&#34;font-size:0.8rem; color:#888; text-align:center; margin-top:4px;&#34;&gt;
+    Integration of CODEX-b with the LHCb trigger system. Source: CODEX-b Collaboration, arXiv:2203.07316; presented by Michael K. Wilkinson, SUSY 2026. 
+  &lt;/figcaption&gt;
+&lt;/figure&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>What is CODEX-β?</title>
+      <link>http://localhost:1313/about/what-is-codex-beta/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/about/what-is-codex-beta/</guid>
+      <description>&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;
+&lt;p&gt;CODEX-β is a small scale demonstrator for the CODEX-b experiment. Its main purpose is to test the structure, detector technology, environment, and integration with LHCb before the CODEX-b detector is built.&lt;/p&gt;
+&lt;h2 id=&#34;design&#34;&gt;Design&lt;/h2&gt;
+&lt;p&gt;CODEX-β is located in the server room area at LHCb (roughly where CODEX-b is purposed to be installed). It is 2m X 2m X 2m in volume and uses 14 2m X 1m RPC triplet panels, the same technology planned for CODEX-b. It operates behind the already exisitng 3m concrete wall without the additional lead shielding and veto system planned for C0DEX-b. This also allows the study of the background in that space.&lt;/p&gt;
+&lt;figure style=&#34;margin: 2rem 0;&#34;&gt;
+  &lt;img src=&#34;installation.png&#34;
+       alt=&#34;CODEX-beta Installation&#34;
+       style=&#34;margin: 0 auto;&#34;&gt;
+  &lt;figcaption style=&#34;font-size:0.8rem; color:#888; text-align:center; margin-top:4px;&#34;&gt;
+    Mechanical support structure and module frames developed for the CODEX-β. Source: Michael K. Wilkinson on behalf of the CODEX-b Collaboration, &lt;i&gt;CODEX-b(β): Status and Prospects&lt;/i&gt;, SUSY 2026. 
+  &lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id=&#34;testing&#34;&gt;Testing&lt;/h2&gt;
+&lt;p&gt;CODEX-β is built to facilitate the later full scale build of CODEX-b. It provides necessary mechanical support structure for the much larger CODEX-b detector. It also demonstrates the suitability of the use of RPCs as the primary detection technology. CODEX-β also helps the integration of the full scale experiment with LHCb. The location of this demonstrator also allows the validation and study of the background and enviroment where CODEX-b is eventually planned to be placed. These preliminary steps taken with CODEX-β are vital for the full scale CODEX-b detector to succeed.&lt;/p&gt;
+&lt;figure style=&#34;margin: 2rem 0;&#34;&gt;
+  &lt;img src=&#34;more-installation.png&#34;
+       alt=&#34;CODEX-beta Installation&#34;
+       style=&#34;margin: 0 auto;&#34;&gt;
+  &lt;figcaption style=&#34;font-size:0.8rem; color:#888; text-align:center; margin-top:4px;&#34;&gt;
+     Assembly and testing of CODEX-β RPC detectors and readout electronics. Source: Michael K. Wilkinson on behalf of the CODEX-b Collaboration, &lt;i&gt;CODEX-b(β): Status and Prospects&lt;/i&gt;, SUSY 2026. 
+  &lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;h2 id=&#34;current-status&#34;&gt;Current Status&lt;/h2&gt;
+&lt;p&gt;As of October 2026, CODEX-β has been installed and has begun taking data with integration with LHCb.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

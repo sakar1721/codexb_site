@@ -1,0 +1,18 @@
+<div class="max-w-prose print:hidden">
+  {{/* Moved to TOC sidebar */}}
+  {{/* partial "page_edit" . */}}
+
+  {{ partial "tags" . }}
+
+  {{ if ne .Section "about" }}
+    {{ partial "components/page_sharer" . }}
+  {{ end }}
+
+  {{ if ne .Section "about" }}
+    {{ partial "page_author" . }}
+  {{ end }}
+
+  {{ partial "components/next-in-series" . }}
+  {{ partial "page_related" . }}
+  {{ partial "comments" . }}
+</div>

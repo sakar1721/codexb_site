@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  
+  
+  <url>
+    <loc>http://localhost:1313/news/codex-%CE%B2-records-first-data/</loc><lastmod>2026-07-08T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
+  <url>
+    <loc>http://localhost:1313/news/</loc><lastmod>2026-07-08T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
+  <url>
+    <loc>http://localhost:1313/news/status-and-prospects/</loc><lastmod>2026-05-19T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
+  <url>
+    <loc>http://localhost:1313/</loc><lastmod>2026-01-05T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
+  <url>
+    <loc>http://localhost:1313/about/</loc><lastmod>2024-05-19T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
+  <url>
+    <loc>http://localhost:1313/news/the-road-ahead/</loc><lastmod>2022-03-14T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
+  <url>
+    <loc>http://localhost:1313/publication_types/</loc><changefreq>weekly</changefreq></url>
+  <url>
+    <loc>http://localhost:1313/tags/</loc><changefreq>weekly</changefreq></url>
+  <url>
+    <loc>http://localhost:1313/about/the-standard-model/</loc><changefreq>weekly</changefreq></url>
+  <url>
+    <loc>http://localhost:1313/about/what-does-codex-b-do/</loc><changefreq>weekly</changefreq></url>
+  <url>
+    <loc>http://localhost:1313/about/what-is-codex-beta/</loc><changefreq>weekly</changefreq></url></urlset>

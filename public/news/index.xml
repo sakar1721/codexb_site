@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>News | </title>
+    <link>http://localhost:1313/news/</link>
+      <atom:link href="http://localhost:1313/news/index.xml" rel="self" type="application/rss+xml" />
+    <description>News</description>
+    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Wed, 08 Jul 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>http://localhost:1313/media/icon_hu_b168ea28ce02f000.png</url>
+      <title>News</title>
+      <link>http://localhost:1313/news/</link>
+    </image>
+    
+    <item>
+      <title>CODEX-beta records first data</title>
+      <link>http://localhost:1313/news/codex-%CE%B2-records-first-data/</link>
+      <pubDate>Wed, 08 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/news/codex-%CE%B2-records-first-data/</guid>
+      <description>&lt;figure style=&#34;margin: 2rem 0;&#34;&gt;
+  &lt;img src=&#34;featured.png&#34;
+       alt=&#34;Standard Model&#34;
+       style=&#34;margin: 0 auto;&#34;&gt;
+  &lt;figcaption style=&#34;font-size:0.8rem; color:#888; text-align:center; margin-top:4px;&#34;&gt;
+    Credit: Carlos Vázquez Sierra, University of A Coruña. Source: Lawrence Berkeley National Laboratory. 
+  &lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;The first data from the CODEX-β demonstrator were successfully recorded at CERN, marking a significant milestone in the development of the proposed full-scale CODEX-b experiment.&lt;/p&gt;
+&lt;p&gt;
+&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>CODEX-b(β): Status and Prospects</title>
+      <link>http://localhost:1313/news/status-and-prospects/</link>
+      <pubDate>Tue, 19 May 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/news/status-and-prospects/</guid>
+      <description>&lt;figure style=&#34;margin: 2rem 0;&#34;&gt;
+  &lt;img src=&#34;featured.png&#34;
+       alt=&#34;Standard Model&#34;
+       style=&#34;margin: 0 auto;&#34;&gt;
+  &lt;figcaption style=&#34;font-size:0.8rem; color:#888; text-align:center; margin-top:4px;&#34;&gt;
+    Photo: IGFAE team members alongside the CODEX-β demonstrator at CERN. Source: [Instituto Galego de Física de Altas Enerxías (IGFAE)](https://igfae.usc.es/igfae/en/category/news/scientific-news/). 
+  &lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;Recent developments in the CODEX-b experiment were presented, with progress in detector construction, CODEX-β commissioning, and future experimental prospects highlighted.&lt;/p&gt;
+&lt;p&gt;
+&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>The Road Ahead for CODEX-b</title>
+      <link>http://localhost:1313/news/the-road-ahead/</link>
+      <pubDate>Mon, 14 Mar 2022 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/news/the-road-ahead/</guid>
+      <description>&lt;figure style=&#34;margin: 2rem 0;&#34;&gt;
+  &lt;img src=&#34;featured.png&#34;
+       alt=&#34;Standard Model&#34;
+       style=&#34;margin: 0 auto;&#34;&gt;
+  &lt;figcaption style=&#34;font-size:0.8rem; color:#888; text-align:center; margin-top:4px;&#34;&gt;
+    Photo: LHCb experiment at CERN. Credit: Maximilien Brice and Julien Marius Ordan / CERN. Source: CERN Document Server.
+  &lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;The scientific motivation, detector design, and future development plans for CODEX-b were outlined, with particular emphasis placed on the CODEX-β demonstrator and its role in searching for long-lived particles.&lt;/p&gt;
+&lt;p&gt;
+&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

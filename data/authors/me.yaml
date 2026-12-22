@@ -1,0 +1,81 @@
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+name:
+  display: CODEX-b
+ # given: Alex
+ # family: Johnson
+postnominals: []
+# status:
+#   icon: ""  # Emoji shown on avatar badge: 💻 developer, 🎨 designer, 🚀 startup, 🔬 researcher, 🎓 student
+# role: Full-Stack Developer
+# email: alex@example.com
+bio: |
+  CODEX-b is a proposed particle detector at CERN designed to search for long-lived particles - and to explore physics beyond the Standard Model.
+
+links:
+  # - icon: brands/facebook
+  #   url: https://www.facebook.com/cern/
+  #   label: facebook
+  - icon: brands/github
+    url: https://github.com/sakar1721/codex-b-site
+  # - icon: brands/linkedin
+  #   url: https://www.linkedin.com/in/sakar-upreti-371296398/
+  - icon: brands/x
+    url: https://x.com/CodexExperiment
+# interests:
+#   - Web Development
+#   - Cloud Architecture
+#   - Open Source
+#   - Developer Experience
+
+# education:
+#   - degree: B.S. Computer Science
+#     institution: State University
+#     start: 2015-09-01
+#     end: 2019-05-31
+#     summary: |
+#       Focus on software engineering and distributed systems.
+#       Senior project on distributed caching systems.
+#     button:
+#       text: View Project
+#       url: https://github.com/alexjohnson/senior-project
+#       icon: brands/github
+
+experience:
+  - role: CODEX-b Proposed
+    icon: "hero/light-bulb"
+    org: 
+    start: 2017-08-30
+    end:
+    summary: |
+      The CODEX-b experiment is first proposed as a dedicated detector at CERN's LHCb experiment to search 
+      for long-lived particles
+
+  - role: CODEX-β Installed
+    icon: "hero/wrench-screwdriver"
+    org: 
+    start: 2025-10-19
+    summary: |
+      The CODEX-β demonstrator is installed near LHCb to evaluate detector performance.
+
+  - role: First Data Taken
+    icon: "hero/beaker"
+    org: 
+    start: 2026-05-01
+    summary: |
+      CODEX-β successfully records its first data and later completes its initial data-taking campaign.
+
+  - role: Full-scale CODEX-b
+    icon: "hero/rocket-launch"
+    org: 
+    start: Coming Soon
+    summary: |
+      Building on CODEX-β, CODEX-b aims to expand
+      the search for long-lived particles.
+languages:
+  - name: English
+    level: 5
+    label: Native
+
+awards: []
